@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 80" role="img" aria-label="Mohan Babu University">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#c94b4b"/>
+      <stop offset="100%" stop-color="#e07a5f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="40" cy="40" r="28" fill="none" stroke="url(#g)" stroke-width="3"/>
+  <circle cx="40" cy="40" r="20" fill="none" stroke="#d4a373" stroke-width="1.5" opacity="0.8"/>
+  <path d="M40 18 L45 32 L60 32 L48 41 L52 55 L40 46 L28 55 L32 41 L20 32 L35 32 Z" fill="url(#g)" opacity="0.95"/>
+  <text x="78" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#c94b4b">MBU</text>
+  <text x="78" y="52" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="700" letter-spacing="2.2" fill="#6b7280">MOHAN BABU</text>
+  <text x="78" y="63" font-family="Arial, Helvetica, sans-serif" font-size="7.5" font-weight="700" letter-spacing="2.2" fill="#6b7280">UNIVERSITY</text>
+</svg>

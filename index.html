@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohan Babu University - Cloud Computing & Data Science Student Portal" />
+  <meta name="theme-color" content="#0a0b1a" />
+  <meta name="color-scheme" content="dark light" />
+  <meta property="og:title" content="MBU Cloud Computing Learning Portal" />
+  <meta property="og:description" content="Nithin's academic portal — Cloud Computing modules, notes, experiments, hackathons, projects, skills and career goals." />
+  <meta property="og:type" content="website" />
+  <title>MBU Cloud Computing Learning Portal</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mbu-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="premium.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <!-- Ambient background -->
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <div class="ambient ambient-c" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#home" data-route="home" aria-label="Go to Home">
+        <img src="assets/mbu-logo.svg" alt="Mohan Babu University Logo" class="brand-logo" id="navLogo" width="120" height="46" fetchpriority="high">
+        <div class="brand-text">
+          <span class="brand-uni">MOHAN BABU UNIVERSITY</span>
+          <span class="brand-sub">Cloud Computing Portal</span>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link" data-route="home">HOME</a></li>
+          <li><a href="#cloud-computing" class="nav-link" data-route="cloud-computing">CLOUD COMPUTING</a></li>
+          <li><a href="#subjects" class="nav-link" data-route="subjects">SUBJECTS</a></li>
+          <li><a href="#hackathon" class="nav-link" data-route="hackathon">HACKATHON</a></li>
+          <li><a href="#projects" class="nav-link" data-route="projects">PROJECTS</a></li>
+          <li><a href="#skills" class="nav-link" data-route="skills">SKILLS</a></li>
+          <li><a href="#career" class="nav-link" data-route="career">CAREER</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Switch theme" title="Toggle dark / light">
+            <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button class="profile-trigger" id="profileTrigger" aria-label="Open student profile" title="Student Profile">
+            <img src="assets/profile.jpg" alt="Student photo" id="navProfilePhoto" class="nav-avatar" onerror="this.onerror=null;this.src='assets/profile-placeholder.svg'">
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app-main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/mbu-logo.svg" alt="MBU Logo" class="footer-logo" width="120" height="44" loading="lazy">
+        <div>
+          <p class="footer-uni">Mohan Babu University</p>
+          <p class="footer-dept">Cloud Computing &amp; Data Science Student Portal</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; <span id="footerYear"></span> Nithin &middot; 24102A030077</p>
+        <p class="footer-note">Built with HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL ROOT -->
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <button class="icon-btn modal-close" id="modalClose" aria-label="Close modal">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- PDF VIEWER MODAL -->
+  <div class="modal-overlay" id="pdfViewerOverlay" aria-hidden="true">
+    <div class="modal modal-xl" role="dialog" aria-modal="true" aria-labelledby="pdfViewerTitle">
+      <div class="modal-header">
+        <h2 class="modal-title" id="pdfViewerTitle">PDF Viewer</h2>
+        <div class="modal-header-actions">
+          <a class="btn btn-ghost btn-sm" id="pdfViewerNewTab" href="#" target="_blank" rel="noopener">Open in New Tab</a>
+          <a class="btn btn-ghost btn-sm" id="pdfViewerDownload" href="#" download>Download</a>
+          <button class="icon-btn modal-close" id="pdfViewerClose" aria-label="Close PDF viewer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body modal-body-pdf">
+        <iframe id="pdfViewerFrame" class="pdf-frame" title="PDF Viewer"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+  <noscript><div class="noscript-note">This portal needs JavaScript enabled to display modules, notes, experiments and saved data.</div></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
